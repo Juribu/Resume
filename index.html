@@ -1,18 +1,27 @@
 <!DOCTYPE html>
-<html lang="en" style="background-color: yellowgreen" >
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Resume</title>
-  </head>
-  <body>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Resume</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <div class="navigation">
+    <a href="#Summary">Summary</a>
+    <a href="#education">Education</a>
+    <a href="#Work_Experience">Work Experience</a>
+    <a href="#Skills">Skills</a>
+    <a href="#Awards">Awards</a>
+  </div>
+
+  <div class="content">
+
+    <img src="./assets/images/HeadShot.png" alt="A headshot of Jay Zheng" height="300" />
     <h1>Jay Zheng</h1>
-    <img
-      src="./assets/images/HeadShot.png"
-      alt="A headshot of Jay Zheng"
-      height="300"
-    />
-    <h2>Summary</h2>
+    <h2 id="Summary">Summary</h2>
     Junior at Cornell University majoring in Statistics and Information Science
     with a focus on Machine Learning and Robotics. I am passionate about
     human-robot interaction and developing innovative, user-focused devices that
@@ -21,7 +30,7 @@
     enhances daily life.
     <hr />
 
-    <h2>Education</h2>
+    <h2 id="education">Education</h2>
     <ul>
       <li>
         Bachelor of Science, Statistics and Information Science - College of
@@ -34,32 +43,32 @@
     </ul>
     <hr />
 
-    <h2>Work Experience</h2>
+    <h2 id="Work_Experience">Work Experience</h2>
     <ul>
       <li>
-        <h3>
+        <h3 class="job-title">
           Research Assistant, Mirror Bot Project- Architecture Robotics Lab,
           Cornell University
-        
-        <h4>September 2024 - Present</h4>
-        <ul>
-          <li>
-            Developed facial and emotion recognition algorithms using OpenCV,
-            enhancing the accuracy of person identification and interaction.
-          </li>
-          <li>
-            Implemented a mirror rotation algorithm, integrating Arduino with
-            computer vision to enable synchronized rotation for dual
-            reflections.
-          </li>
-          <li>
-            Collaborated on integrating ROS and Arduino frameworks to streamline
-            the functionality of the interactive mirror system
-          </li>
-        </ul>
+
+          <h4>September 2024 - Present</h4>
+          <ul>
+            <li>
+              Developed facial and emotion recognition algorithms using OpenCV,
+              enhancing the accuracy of person identification and interaction.
+            </li>
+            <li>
+              Implemented a mirror rotation algorithm, integrating Arduino with
+              computer vision to enable synchronized rotation for dual
+              reflections.
+            </li>
+            <li>
+              Collaborated on integrating ROS and Arduino frameworks to streamline
+              the functionality of the interactive mirror system
+            </li>
+          </ul>
       </li>
       <li>
-        <h3>
+        <h3 class="job-title">
           Flight Equipment Technician - U.S Marine Corp Reserve, Miramar, CA
         </h3>
       </li>
@@ -81,7 +90,7 @@
       </ul>
 
       <li>
-        <h3>
+        <h3 class="job-title">
           Math Tutor - Extended Opportunity Programs and Services, Walnut, CA
         </h3>
         <h4>September 2023 – June 2024</h4>
@@ -103,10 +112,12 @@
         </ul>
     </ul>
     <hr />
-    <h2>Skills</h2>
+    <h2 id="Skills">Skills</h2>
 
     <ul>
-      <li><h3>Hard</h3></li>
+      <li>
+        <h3>Hard</h3>
+      </li>
       <ul>
         <li>Data Cleaning</li>
         <li>Data Visualizations</li>
@@ -116,7 +127,9 @@
         <li>Building Machine Learning Models</li>
         <li>OpenCV</li>
       </ul>
-      <li><h3>Soft</h3></li>
+      <li>
+        <h3>Soft</h3>
+      </li>
       <ul>
         <li>Leadership</li>
         <li>Teamwork</li>
@@ -129,7 +142,7 @@
       </ul>
     </ul>
     <hr />
-    <h2>Awards and Certifications</h2>
+    <h2 id="Awards">Awards and Certifications</h2>
     <ul>
       <li>
         Machine Learning Foundations Certificate, Grade 99% - Cornell Tech, NY
@@ -149,11 +162,13 @@
     </ul>
 
     <hr />
-    <h2>Other</h2>
+    <h2 id="Other">Other</h2>
     <ul>
       <li><a href="./public/contact.html">Contact Me</a></li>
       <li><a href="./public/hobby.html">Hobbies</a></li>
     </ul>
-  </body>
-  <footer>©Jay Zheng. All rights reserved.</footer>
+  </div>
+</body>
+<footer>©Jay Zheng. All rights reserved.</footer>
+
 </html>
